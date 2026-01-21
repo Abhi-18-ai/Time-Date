@@ -1,0 +1,36 @@
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #473e3e;
+}
+
+.clock{
+    border: 2px;
+    font-size: 60px;
+    background: #78afbd;
+    padding: 20px 25px;
+    border-top-left-radius: 13px;
+    border-bottom-left-radius: 13px;
+    letter-spacing: 4px;
+    
+}
+.date {
+  border: 2px;
+    
+    background: #78afbd;
+    padding: 3px 25px;
+    border-radius: 10px;
+    letter-spacing: 2px;
+}
+.datenum{
+    font-size: 45px;
+    margin: 10px;
+    display: grid;
+}
+.day{
+    font-size: 25px;
+    color:#ffee04;
+}
